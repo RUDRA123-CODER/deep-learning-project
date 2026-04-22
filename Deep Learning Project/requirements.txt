@@ -1,0 +1,22 @@
+# ============================================================
+# requirements.txt — Spam Email Classifier
+# Install with:  pip install -r requirements.txt
+# ============================================================
+
+# Deep learning framework
+tensorflow>=2.12.0
+
+# Data handling & numerical computing
+numpy>=1.23.0
+pandas>=1.5.0
+
+# Machine-learning utilities
+scikit-learn>=1.2.0
+
+# Streamlit dashboard
+streamlit>=1.28.0
+
+# Visualisation (training curves)
+matplotlib>=3.6.0
+
+# pickle is part of Python's standard library — no install needed
